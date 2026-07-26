@@ -1,0 +1,20 @@
+{
+  "cameraId": "store-01-entry",
+  "storeId": "store-01",
+  "entered": 14,
+  "exited": 9,
+  "currentOccupancy": 5,
+  "activeTracks": [
+    { "trackId": 21, "x": 0.42, "y": 0.68, "confidence": 0.91 }
+  ],
+  "events": [
+    {
+      "eventId": "store-01-entry-21-20260722T143000Z-enter",
+      "trackId": 21,
+      "direction": "ENTER",
+      "confidence": 0.91,
+      "occurredAt": "2026-07-22T17:30:00+03:00"
+    }
+  ],
+  "timestamp": "2026-07-22T17:30:00+03:00"
+}

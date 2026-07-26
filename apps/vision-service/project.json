@@ -1,0 +1,44 @@
+{
+  "name": "vision-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/vision-service/src",
+  "tags": ["scope:vision", "type:application"],
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "commands": [
+          "tsc -p apps/vision-service/tsconfig.app.json",
+          "node dist/apps/vision-service/main.js"
+        ],
+        "parallel": false
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "outputs": ["{workspaceRoot}/dist/apps/vision-service"],
+      "options": { "command": "tsc -p apps/vision-service/tsconfig.app.json" }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": { "command": "jest --config apps/vision-service/jest.config.js" }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": { "command": "eslint apps/vision-service/src prisma/seed.ts" }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsc -p apps/vision-service/tsconfig.spec.json --noEmit" }
+    },
+    "migration": {
+      "executor": "nx:run-commands",
+      "options": { "command": "prisma migrate deploy" }
+    },
+    "seed": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsx prisma/seed.ts" }
+    }
+  }
+}

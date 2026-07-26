@@ -1,0 +1,10 @@
+[
+  {
+    "index": 1,
+    "cameraId": "store-01-entry",
+    "storeId": "store-01",
+    "name": "Main Entrance Camera",
+    "location": "Main entrance",
+    "directionMode": "TOP_TO_BOTTOM_ENTRY"
+  }
+]
